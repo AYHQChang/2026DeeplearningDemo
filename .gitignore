@@ -13,3 +13,6 @@ logs/
 03_rnn_lab/06_text_classification/data/*.tsv
 03_rnn_lab/06_text_classification/data/*.zip
 03_rnn_lab/06_text_classification/data/*.tar.gz
+
+# IMDb 数据集解压后的工作目录（用 05_transformer_class/extract_aclImdb.py 生成）
+05_transformer_class/aclImdb_v1/
