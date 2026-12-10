@@ -1,0 +1,8 @@
+类别                       训练     测试
+apple_pie                80     20
+baby_back_ribs           80     20
+baklava                  80     20
+beef_carpaccio           80     20
+beef_tartare             80     20
+------------------------------------
+总计                      400    100
